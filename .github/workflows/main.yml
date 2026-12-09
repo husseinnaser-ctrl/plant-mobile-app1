@@ -37,7 +37,7 @@ jobs:
 
       - name: Build Android APK
         run: |
-          flet build apk --project "PlantStations" --product "Plant Stations" --org "com.plantpower.app" --yes
+          flet build apk --project "PlantStations" --product "Plant Stations" --org "com.plantpower.app" 
 
       - name: Upload APK Artifact
         uses: actions/upload-artifact@v4
